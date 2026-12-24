@@ -32,13 +32,15 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![Angular Material](https://img.shields.io/badge/Angular_Material-F44336?style=flat-square&logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Banco de Dados**
+**Banco de Dados & Armazenamento**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 **Ferramentas & Outros**
 
@@ -73,16 +75,17 @@
 
 #### 🛒 [Skinet E-commerce](https://github.com/PamelaMBadermann/skinet-ecommerce)
 
-Projeto de estudos de um e-commerce Full Stack, desenvolvido para aprofundar conhecimentos em desenvolvimento de APIs, arquitetura de software e integração frontend/backend.
+Projeto de estudos de um e-commerce Full Stack, desenvolvido para aprofundar meus conhecimentos em .NET e Angular. A proposta é construir uma aplicação modular, escalável e adaptável a diferentes segmentos do comércio eletrônico.
 
-- Desenvolvimento de API RESTful com ASP.NET Core.
-- Persistência de dados utilizando Entity Framework Core e PostgreSQL.
-- Organização do backend em camadas.
-- Desenvolvimento do frontend com Angular.
-- Estudos de autenticação JWT e integração entre frontend e backend.
-- Utilização de Docker no ambiente de desenvolvimento.
+- Desenvolvimento de API REST com ASP.NET Core.
+- Persistência de dados com Entity Framework Core e SQL Server.
+- Catálogo de produtos com filtros, busca, ordenação e paginação.
+- Desenvolvimento do frontend com Angular 21.
+- Carrinho de compras integrado ao Redis.
+- Gerenciamento de estado com Angular Signals.
+- Configuração do ambiente com Docker Compose.
 
-**Tecnologias:** C#, .NET 9, ASP.NET Core, EF Core, PostgreSQL, Angular e Docker.
+**Tecnologias:** C#, .NET 9, ASP.NET Core, EF Core, SQL Server, Redis, Angular 21, Angular Material, TypeScript, Tailwind CSS e Docker.
 
 🚧 *Projeto em desenvolvimento.*
 
@@ -106,6 +109,7 @@ Aplicação desenvolvida para gerenciamento visual e organização de mesas em r
 
 - Arquitetura de software e boas práticas com .NET.
 - Desenvolvimento de aplicações com Angular.
+- Reatividade e gerenciamento de estado com Angular Signals.
 - Testes automatizados e qualidade de software.
 - Desenvolvimento mobile com React Native e TypeScript.
 - Integração de APIs e persistência de dados.
